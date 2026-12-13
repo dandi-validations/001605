@@ -1,0 +1,133 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001605 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse2/sub-mouse2_ses-20131220_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse2/sub-mouse2_ses-20131222_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse1/sub-mouse1_ses-20131009_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse1/sub-mouse1_ses-20131011_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse2/sub-mouse2_ses-20131219_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse2/sub-mouse2_ses-20131224_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse2/sub-mouse2_ses-20131226_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse2/sub-mouse2_ses-20131227_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse2/sub-mouse2_ses-20140117_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse2/sub-mouse2_ses-20140119_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse3/sub-mouse3_ses-20131222_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse3/sub-mouse3_ses-20131219_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse2/sub-mouse2_ses-20140120_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse3/sub-mouse3_ses-20131223_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse2/sub-mouse2_ses-20131228_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse3/sub-mouse3_ses-20131224_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse4/sub-mouse4_ses-20140303_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse3/sub-mouse3_ses-20131227_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse4/sub-mouse4_ses-20140304_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse4/sub-mouse4_ses-20140306_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse4/sub-mouse4_ses-20140302_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse4/sub-mouse4_ses-20140308_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse4/sub-mouse4_ses-20140307_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse4/sub-mouse4_ses-20140310_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse4/sub-mouse4_ses-20140311_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse4/sub-mouse4_ses-20140312_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse4/sub-mouse4_ses-20140313_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse4/sub-mouse4_ses-20140315_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse4/sub-mouse4_ses-20140316_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse4/sub-mouse4_ses-20140317_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse4/sub-mouse4_ses-20140319_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse5/sub-mouse5_ses-20140225_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse5/sub-mouse5_ses-20140227_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse5/sub-mouse5_ses-20140226_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse5/sub-mouse5_ses-20140301_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse5/sub-mouse5_ses-20140304_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse5/sub-mouse5_ses-20140305_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse5/sub-mouse5_ses-20140310_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse5/sub-mouse5_ses-20140308_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse5/sub-mouse5_ses-20140307_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse5/sub-mouse5_ses-20140312_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse5/sub-mouse5_ses-20140314_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse5/sub-mouse5_ses-20140313_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse5/sub-mouse5_ses-20140318_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse5/sub-mouse5_ses-20140317_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse5/sub-mouse5_ses-20140319_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse6/sub-mouse6_ses-20140308_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse6/sub-mouse6_ses-20140310_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse6/sub-mouse6_ses-20140311_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse6/sub-mouse6_ses-20140312_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse6/sub-mouse6_ses-20140313_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse6/sub-mouse6_ses-20140314_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse6/sub-mouse6_ses-20140315_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse6/sub-mouse6_ses-20140316_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse6/sub-mouse6_ses-20140320_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse6/sub-mouse6_ses-20140319_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse6/sub-mouse6_ses-20140321_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse6/sub-mouse6_ses-20140323_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse6/sub-mouse6_ses-20140326_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse6/sub-mouse6_ses-20140324_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse6/sub-mouse6_ses-20140327_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse7/sub-mouse7_ses-20140326_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse7/sub-mouse7_ses-20140327_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse7/sub-mouse7_ses-20140328_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse7/sub-mouse7_ses-20140406_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse7/sub-mouse7_ses-20140408_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse7/sub-mouse7_ses-20140407_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse7/sub-mouse7_ses-20140410_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse7/sub-mouse7_ses-20140412_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse7/sub-mouse7_ses-20140411_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse7/sub-mouse7_ses-20140418_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse7/sub-mouse7_ses-20140414_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse7/sub-mouse7_ses-20140415_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140316_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140318_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140321_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140319_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140323_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140324_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140326_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140329_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140327_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140328_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140402_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140403_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140406_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140407_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140409_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140408_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140411_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140414_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140412_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140416_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001605/sub-mouse8/sub-mouse8_ses-20140418_behavior+ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 94)
+Registered 94 of 94 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001605 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 0
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/001605/001605/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001605/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
