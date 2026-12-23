@@ -1,0 +1,126 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-23 14:12:50,507 [    INFO] Validating 94 files
+2026-12-23 14:13:00,203 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:13:00,813 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:13:01,438 [    INFO] [1/94] sub-mouse7/sub-mouse7_ses-20140407_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:01,508 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:13:01,553 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:13:01,606 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:13:01,616 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:13:01,917 [    INFO] [2/94] sub-mouse7/sub-mouse7_ses-20140412_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:01,980 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:13:02,083 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:13:02,806 [    INFO] [3/94] sub-mouse7/sub-mouse7_ses-20140410_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:03,067 [    INFO] [4/94] sub-mouse7/sub-mouse7_ses-20140406_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:03,087 [    INFO] [5/94] sub-mouse7/sub-mouse7_ses-20140411_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:03,141 [    INFO] [6/94] sub-mouse7/sub-mouse7_ses-20140326_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:03,144 [    INFO] [7/94] sub-mouse7/sub-mouse7_ses-20140414_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:03,546 [    INFO] [8/94] sub-mouse7/sub-mouse7_ses-20140418_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:05,225 [    INFO] [9/94] sub-mouse7/sub-mouse7_ses-20140408_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:05,616 [    INFO] [10/94] sub-mouse7/sub-mouse7_ses-20140415_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:06,638 [    INFO] [11/94] sub-mouse7/sub-mouse7_ses-20140328_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:07,031 [    INFO] [12/94] sub-mouse6/sub-mouse6_ses-20140320_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:07,033 [    INFO] [13/94] sub-mouse7/sub-mouse7_ses-20140327_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:07,170 [    INFO] [14/94] sub-mouse6/sub-mouse6_ses-20140313_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:07,220 [    INFO] [15/94] sub-mouse6/sub-mouse6_ses-20140316_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:07,364 [    INFO] [16/94] sub-mouse6/sub-mouse6_ses-20140324_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:08,984 [    INFO] [17/94] sub-mouse6/sub-mouse6_ses-20140308_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:09,056 [    INFO] [18/94] sub-mouse6/sub-mouse6_ses-20140319_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:10,145 [    INFO] [19/94] sub-mouse6/sub-mouse6_ses-20140310_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:10,697 [    INFO] [20/94] sub-mouse6/sub-mouse6_ses-20140314_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:10,715 [    INFO] [21/94] sub-mouse6/sub-mouse6_ses-20140321_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:10,763 [    INFO] [22/94] sub-mouse6/sub-mouse6_ses-20140326_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:11,045 [    INFO] [23/94] sub-mouse6/sub-mouse6_ses-20140311_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:11,172 [    INFO] [24/94] sub-mouse6/sub-mouse6_ses-20140327_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:12,775 [    INFO] [25/94] sub-mouse6/sub-mouse6_ses-20140315_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:12,808 [    INFO] [26/94] sub-mouse6/sub-mouse6_ses-20140323_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:13,582 [    INFO] [27/94] sub-mouse6/sub-mouse6_ses-20140312_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:14,160 [    INFO] [28/94] sub-mouse1/sub-mouse1_ses-20131009_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:14,373 [    INFO] [29/94] sub-mouse1/sub-mouse1_ses-20131011_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:14,404 [    INFO] [30/94] sub-mouse8/sub-mouse8_ses-20140412_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:14,651 [    INFO] [31/94] sub-mouse8/sub-mouse8_ses-20140326_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:14,797 [    INFO] [32/94] sub-mouse8/sub-mouse8_ses-20140324_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:16,182 [    INFO] [33/94] sub-mouse8/sub-mouse8_ses-20140318_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:16,435 [    INFO] [34/94] sub-mouse8/sub-mouse8_ses-20140323_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:17,232 [    INFO] [35/94] sub-mouse8/sub-mouse8_ses-20140316_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:17,579 [    INFO] [36/94] sub-mouse8/sub-mouse8_ses-20140418_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:17,683 [    INFO] [37/94] sub-mouse8/sub-mouse8_ses-20140408_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:18,026 [    INFO] [38/94] sub-mouse8/sub-mouse8_ses-20140406_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:18,291 [    INFO] [39/94] sub-mouse8/sub-mouse8_ses-20140407_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:18,385 [    INFO] [40/94] sub-mouse8/sub-mouse8_ses-20140414_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:19,549 [    INFO] [41/94] sub-mouse8/sub-mouse8_ses-20140411_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:19,628 [    INFO] [42/94] sub-mouse8/sub-mouse8_ses-20140328_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:20,183 [    INFO] [43/94] sub-mouse8/sub-mouse8_ses-20140402_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:20,825 [    INFO] [44/94] sub-mouse8/sub-mouse8_ses-20140416_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:21,005 [    INFO] [45/94] sub-mouse8/sub-mouse8_ses-20140321_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:21,548 [    INFO] [46/94] sub-mouse8/sub-mouse8_ses-20140327_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:21,653 [    INFO] [47/94] sub-mouse8/sub-mouse8_ses-20140403_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:22,310 [    INFO] [48/94] sub-mouse8/sub-mouse8_ses-20140319_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:23,134 [    INFO] [49/94] sub-mouse8/sub-mouse8_ses-20140329_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:23,282 [    INFO] [50/94] sub-mouse8/sub-mouse8_ses-20140409_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:23,677 [    INFO] [51/94] sub-mouse3/sub-mouse3_ses-20131223_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:24,307 [    INFO] [52/94] sub-mouse3/sub-mouse3_ses-20131227_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:24,516 [    INFO] [53/94] sub-mouse3/sub-mouse3_ses-20131222_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:24,794 [    INFO] [54/94] sub-mouse3/sub-mouse3_ses-20131224_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:24,949 [    INFO] [55/94] sub-mouse3/sub-mouse3_ses-20131219_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:25,908 [    INFO] [56/94] sub-mouse4/sub-mouse4_ses-20140306_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:26,898 [    INFO] [57/94] sub-mouse4/sub-mouse4_ses-20140304_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:26,920 [    INFO] [58/94] sub-mouse4/sub-mouse4_ses-20140303_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:27,478 [    INFO] [59/94] sub-mouse4/sub-mouse4_ses-20140315_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:27,640 [    INFO] [60/94] sub-mouse4/sub-mouse4_ses-20140313_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:28,107 [    INFO] [61/94] sub-mouse4/sub-mouse4_ses-20140302_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:28,541 [    INFO] [62/94] sub-mouse4/sub-mouse4_ses-20140310_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:28,586 [    INFO] [63/94] sub-mouse4/sub-mouse4_ses-20140312_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:29,238 [    INFO] [64/94] sub-mouse4/sub-mouse4_ses-20140311_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:30,673 [    INFO] [65/94] sub-mouse4/sub-mouse4_ses-20140307_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:31,038 [    INFO] [66/94] sub-mouse4/sub-mouse4_ses-20140316_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:31,365 [    INFO] [67/94] sub-mouse4/sub-mouse4_ses-20140317_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:31,479 [    INFO] [68/94] sub-mouse4/sub-mouse4_ses-20140308_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:32,317 [    INFO] [69/94] sub-mouse4/sub-mouse4_ses-20140319_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:32,506 [    INFO] [70/94] sub-mouse5/sub-mouse5_ses-20140227_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:32,694 [    INFO] [71/94] sub-mouse5/sub-mouse5_ses-20140308_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:33,131 [    INFO] [72/94] sub-mouse5/sub-mouse5_ses-20140226_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:34,382 [    INFO] [73/94] sub-mouse5/sub-mouse5_ses-20140314_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:34,553 [    INFO] [74/94] sub-mouse5/sub-mouse5_ses-20140304_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:35,018 [    INFO] [75/94] sub-mouse5/sub-mouse5_ses-20140307_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:35,279 [    INFO] [76/94] sub-mouse5/sub-mouse5_ses-20140312_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:35,863 [    INFO] [77/94] sub-mouse5/sub-mouse5_ses-20140319_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:36,127 [    INFO] [78/94] sub-mouse5/sub-mouse5_ses-20140310_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:36,159 [    INFO] [79/94] sub-mouse5/sub-mouse5_ses-20140313_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:36,652 [    INFO] [80/94] sub-mouse5/sub-mouse5_ses-20140225_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:37,999 [    INFO] [81/94] sub-mouse5/sub-mouse5_ses-20140305_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:38,001 [    INFO] [82/94] sub-mouse5/sub-mouse5_ses-20140301_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:38,353 [    INFO] [83/94] sub-mouse5/sub-mouse5_ses-20140318_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:38,691 [    INFO] [84/94] sub-mouse5/sub-mouse5_ses-20140317_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:39,405 [    INFO] [85/94] sub-mouse2/sub-mouse2_ses-20131224_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:39,702 [    INFO] [86/94] sub-mouse2/sub-mouse2_ses-20131227_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:39,751 [    INFO] [87/94] sub-mouse2/sub-mouse2_ses-20131228_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:40,061 [    INFO] [88/94] sub-mouse2/sub-mouse2_ses-20140119_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:41,488 [    INFO] [89/94] sub-mouse2/sub-mouse2_ses-20140120_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:41,675 [    INFO] [90/94] sub-mouse2/sub-mouse2_ses-20140117_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:41,901 [    INFO] [91/94] sub-mouse2/sub-mouse2_ses-20131226_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:42,007 [    INFO] [92/94] sub-mouse2/sub-mouse2_ses-20131222_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:42,553 [    INFO] [93/94] sub-mouse2/sub-mouse2_ses-20131220_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:43,004 [    INFO] [94/94] sub-mouse2/sub-mouse2_ses-20131219_behavior+ophys.nwb: 1 issue
+2026-12-23 14:13:44,384 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 188
+By severity:
+  WARNING: 94
+  INFO: 94
+By validator:
+  dandi: 94
+  nwbinspector: 94
+By standard:
+  DANDI-LAYOUT: 94
+  N/A: 94
+2026-12-23 14:13:44,385 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.12.48Z-3774.log
+2026-12-23 14:13:45,149 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.13.45Z-25553.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
